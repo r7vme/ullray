@@ -1,0 +1,14 @@
+[Unit]
+Description=ullray
+After=network.target
+
+[Service]
+Restart=on-failure
+RestartSec=5s
+Type=oneshot
+ExecStart=/usr/bin/ullray.sh
+RemainAfterExit=true
+ExecStop=/bin/bash -c "ip link del dev ullray"
+
+[Install]
+WantedBy=multi-user.target

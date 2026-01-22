@@ -1,0 +1,12 @@
+[Unit]
+Description=ping
+StartLimitBurst=100
+
+[Service]
+Restart=on-failure
+RestartSec=5
+ExecStart=ping.py --ping_pairs 10.5.5.1-10.5.5.2
+WorkingDirectory=/data
+
+[Install]
+WantedBy=multi-user.target

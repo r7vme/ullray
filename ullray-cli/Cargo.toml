@@ -1,0 +1,21 @@
+[package]
+name = "ullray-cli"
+description = "Multipath L3 VPN for latency critical applications"
+version = "0.1.0"
+authors = ["Roman Sokolkov"]
+# original authors of boringtun-cli
+# "Noah Kennedy <nkennedy@cloudflare.com>", "Andy Grover <agrover@cloudflare.com>", "Jeff Hiner <jhiner@cloudflare.com>"
+license = "BSD-3-Clause"
+edition = "2021"
+
+[dependencies]
+daemonize = "0.4.1"
+clap = { version = "3.1.6", features = ["env"] }
+tracing = "0.1.31"
+tracing-subscriber = "0.3.9"
+tracing-appender = "0.2.1"
+coredump = "0.1.2"
+
+[dependencies.ullray]
+version = "0.1.0"
+path = "../ullray"
